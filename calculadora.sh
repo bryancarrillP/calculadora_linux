@@ -91,7 +91,7 @@ mostrar_error() {
 mostrar_menu() {
     clear
     echo "==========================================="
-    echo "     CALCULADORA CIENTÍFICA EN BASH        "
+    echo "     CALCULADORA CIENTÍFICA        "
     echo "==========================================="
     echo "1. Suma"
     echo "2. Resta"
